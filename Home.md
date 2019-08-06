@@ -11,4 +11,5 @@ Contents:
 2. [Configuring the Plugin](https://github.com/Harieo/Seasons/wiki/Configuring-the-Plugin)
 3. [Setting up the Plugin](https://github.com/Harieo/Seasons/wiki/Setting-up-the-Plugin)
 4. [How to use Placeholders](https://github.com/Harieo/Seasons/wiki/How-to-use-Placeholders)
-5. [Making Suggestions and Reporting Bugs](https://github.com/Harieo/Seasons/issues)
+5. [Safely Handling a Configuration Update](https://github.com/Harieo/Seasons/wiki/Safely-Handling-a-Configuration-File-Update)
+6. [Making Suggestions and Reporting Bugs](https://github.com/Harieo/Seasons/issues)
