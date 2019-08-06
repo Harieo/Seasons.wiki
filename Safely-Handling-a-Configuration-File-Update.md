@@ -68,4 +68,4 @@ This guide definitely needs an example of following the steps above. Let's follo
 
 4. I copy and paste my backup configuration into the new `lang.yml` **WITHOUT** editing the new weather from the update.  
    
-   **Jop done!** I know have all my configuration back and can edit the new weather without a problem!
+   **Job done!** I know have all my configuration back and can edit the new weather without a problem!
