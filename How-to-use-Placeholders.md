@@ -6,15 +6,15 @@ _This guide will explain how Seasons responds to placeholders_
 
 ## Placeholders
 
-1. All Seasons placeholders must be prefixed with `seasons` to tell the API where to send the request. 
+1. All Seasons placeholders must be prefixed with `seasons` to tell the API where to send the request.   
    You do this by adding it as the first part of your placeholder, like this: `%seasons_`
 
-2. Next, you need to define what information you would like. The options are: `season, weather or day`
+2. Next, you need to define what information you would like. The options are: `season, weather or day`.   
    For example, if we wanted the Season of our world, we'd use: `%seasons_season%`
 
    **If you do not use the next step, Seasons will take the world of the player using the Placeholder, which is your choice!**
 
-3. If we want to define the world to get the information for, we will need to add that to our placeholder at the end
+3. If we want to define the world to get the information for, we will need to add that to our placeholder at the end.  
    For example, if I wanted the Season of a world called ExampleWorld, I would use the placeholder: `%seasons_season_ExampleWorld%`
 
 ## Examples
