@@ -2,7 +2,7 @@
 
 Seasons is quite an automated plugin that doesn't require command usage from players very often. However, a few quality-of-life commands and some server administrator commands are available.
 
-As with most public plugin, Seasons uses **Bukkit permissions** as standard and will not make any attempts to interact with other permissions plugins.
+As with most public plugins, Seasons uses **Bukkit permissions** as standard and will not make any attempts to interact with other permissions plugins.
 
 _This guide will give a rundown of the Commands and Permissions for Seasons._
 
