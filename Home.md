@@ -13,3 +13,4 @@ Contents:
 4. [How to use Placeholders](https://github.com/Harieo/Seasons/wiki/How-to-use-Placeholders)
 5. [Safely Handling a Configuration Update](https://github.com/Harieo/Seasons/wiki/Safely-Handling-a-Configuration-File-Update)
 6. [Making Suggestions and Reporting Bugs](https://github.com/Harieo/Seasons/issues)
+7. [List of Weathers and Effects](https://github.com/Harieo/Seasons/wiki/List-of-Weather-and-Effect-Ids)
