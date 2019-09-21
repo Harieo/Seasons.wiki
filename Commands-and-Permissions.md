@@ -14,6 +14,7 @@ _This guide will give a rundown of the Commands and Permissions for Seasons._
 /seasons effects - Provides information on the effects of the current weather. [No Permission Required]
 /seasons import <world name> - Imports the given world into Seasons and loads the plugin on it. [Requires seasons.import]
 /seasons reload - Reloads all configuration for the plugin. [Requires seasons.reload]
+/seasons config - Shows your configuration settings. [Requires seasons.config]
 ```
 
 **/changeseason** - A command which changes the season for a world
@@ -69,5 +70,8 @@ This is the permissions section of the plugin.yml file from Seasons.
     default: op
   seasons.import:
     description: Allows you to import a world into seasons with /seasons import <world>
+    default: op
+  seasons.config:
+    description: Allows you to see your configuration options in-game
     default: op
 ```
