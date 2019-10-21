@@ -15,6 +15,7 @@ _This guide will give a rundown of the Commands and Permissions for Seasons._
 /seasons import <world name> - Imports the given world into Seasons and loads the plugin on it. [Requires seasons.import]
 /seasons reload - Reloads all configuration for the plugin. [Requires seasons.reload]
 /seasons config - Shows your configuration settings. [Requires seasons.config]
+/seasons list <option> - Shows all weathers and seasons that are available on the plugin [No Permission Required]
 ```
 
 **/changeseason** - A command which changes the season for a world
