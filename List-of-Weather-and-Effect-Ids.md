@@ -20,22 +20,22 @@ This is the list of Weathers since v2.3.0:
 * Snowy
 
 ## Effects
-Effects are the result of weathers and impose buffs/debuffs on the player if they're enabled. **The id of an effect is NOT its name**, they are different for coding reasons (spaces aren't friendly). 
+Effects are the result of weathers and impose buffs/debuffs on the player if they're enabled. **The id of an effect IS the same as its name** as of the v2.4.0 update!
 
 This is the list of effects, including their name and id:
-* Devastation (id: devastation)
-* Feels Good (id: feels-good)
-* Fluffy Coat (id: fluffy-coat)
-* Frostbite (id: frost-bite)
-* Hold onto Your Hat (id: hold-onto-your-hat) 
-* Hot Sand (id: hot-sand)
-* Icy (id: icy)
-* Primitive Heating (id: primitive-heating)
-* Revitalized (id: revitalized)
-* Soldering Iron (id: soldering-iron)
-* Strong Current (id: strong-current)
-* Sweating (id: sweating)
-* The Shivers (id: the-shivers)
-* Warming Stew (id: warming-stew)
-* Wet Mud (id: wet-mud)
-* Wind in your Boots (id: wind-in-your-boots)
+* Devastation
+* Feels Good
+* Fluffy Coat
+* Frostbite
+* Hold onto Your Hat
+* Hot Sand
+* Icy
+* Primitive Heating
+* Revitalized
+* Soldering Iron
+* Strong Current
+* Sweating
+* The Shivers
+* Warming Stew
+* Wet Mud
+* Wind in your Boots
