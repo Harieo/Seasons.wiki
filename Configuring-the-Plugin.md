@@ -20,6 +20,10 @@ DaysPerSeason: 30
 SecondsOfDamage: 3
 // Decide whether to enable weathers and their effects as a whole (set to false if you just want the RP)
 CustomWeathers: true
+// The amount of blocks which should be scanned above a player to determine if they are indoors
+RoofHeight: 10
+// Decide whether to enable the Action Bar (a message abover your hotbar telling you the season and weather)
+ActionBar: true
 // A list of worlds that Seasons will NOT run on (e.g the default is the nether and the end)
 disabled-worlds:
 - world_nether
