@@ -22,9 +22,9 @@ SecondsOfDamage: 3
 CustomWeathers: true
 // The amount of blocks which should be scanned above a player to determine if they are indoors
 RoofHeight: 10
-// Decide whether to enable the Action Bar (a message abover your hotbar telling you the season and weather)
+// Decide whether to enable the Action Bar (a message above your hotbar telling you the season and weather)
 ActionBar: true
-// Choose whether to send title messages (on screen messages) to players when the weather or season changes
+// Choose whether to send title messages (on-screen messages) to players when the weather or season changes
 TitleMessages:
     weather: false // Set to 'true' to send a message when the weather changes
     season: false // Set to 'true' to send a message when the season changes
@@ -35,11 +35,14 @@ disabled-worlds:
 // A list of weathers that Seasons should not use (e.g 'rainy')
 disabled-weathers: 
 - rainy
+// A list of effects that Seasons should not use (e.g 'devastation')
+disabled-effects:
+- devastation
 ```
 
 **Lang.yml** - The Language File
 ```
-// Set the name of weathers and the messages that happens when the weather occurs in the world
+// Set the name of weather and the messages that happen when the weather occurs in the world
 weathers:
     name:
         beautiful: '&aBeautiful'
@@ -84,7 +87,7 @@ seasons:
 // Change the message given when effects are triggered for a player and when the effect is given or taken from a player
 effects:
     on-trigger:
-        devastation: '&cYour hearts beats rapidly, yours legs tremble and you find you cannot regenerate health until this Devastation passes!'
+        devastation: '&cYour heart beats rapidly, your legs tremble and you find you cannot regenerate health until this Devastation passes!'
         feels-good: '&aThe breeze feels so good on your skin, armour would just ruin the effect...'
         fluffy-coat: '&aYour armour gives you a soothing warmth, making you resistant to the harsh cold!'
         frostbite: '&cThe world is freezing over and so will you if you fail to get armour on!'
